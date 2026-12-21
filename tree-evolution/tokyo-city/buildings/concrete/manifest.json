@@ -1,0 +1,7098 @@
+{
+ "built": "2026-12-13",
+ "set": "tokyoBuildings",
+ "units": "metres",
+ "facing": "+X",
+ "count": 32,
+ "bundle": null,
+ "bundleBytes": 0,
+ "themes": [
+  {
+   "id": "concrete",
+   "name": "Concrete City Buildings",
+   "note": "Thirty-two Tokyo-style walk-in buildings in the concrete style",
+   "models": [
+    {
+     "name": "Concrete Convenience Store",
+     "kind": "Shop",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style convenience store you can walk into, with one floor of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Convenience Store",
+     "style": "Concrete",
+     "floors": 1,
+     "size": [
+      13.17,
+      4.55,
+      10.5
+     ],
+     "height": 4.55,
+     "width": 13.17,
+     "tris": 17060,
+     "budget": 60000,
+     "parts": 1125,
+     "file": "concrete__concrete_convenience_store.glb",
+     "bytes": 427832,
+     "slots": [
+      "surface",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Stockroom",
+       "storey": 0,
+       "y": 0.15,
+       "area": 9.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Staff Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 7.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Shop Floor",
+       "storey": 0,
+       "y": 0.15,
+       "area": 52.8,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 1,
+     "colliders": 538
+    },
+    {
+     "name": "Concrete Ramen Shop",
+     "kind": "Restaurant",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style ramen shop you can walk into, with 2 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Ramen Shop",
+     "style": "Concrete",
+     "floors": 2,
+     "size": [
+      12.17,
+      7.75,
+      8.5
+     ],
+     "height": 7.75,
+     "width": 12.17,
+     "tris": 10344,
+     "budget": 60000,
+     "parts": 649,
+     "file": "concrete__concrete_ramen_shop.glb",
+     "bytes": 264672,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 11.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 0,
+       "y": 0.15,
+       "area": 9.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Noodle Counter",
+       "storey": 0,
+       "y": 0.15,
+       "area": 22,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.55,
+       "area": 13,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Owner Bedroom",
+       "storey": 1,
+       "y": 3.55,
+       "area": 14.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Owner Living Room",
+       "storey": 1,
+       "y": 3.55,
+       "area": 16.1,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 2,
+     "colliders": 460
+    },
+    {
+     "name": "Concrete Sushi Bar",
+     "kind": "Restaurant",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style sushi bar you can walk into, with one floor of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Sushi Bar",
+     "style": "Concrete",
+     "floors": 1,
+     "size": [
+      12.17,
+      4.55,
+      9
+     ],
+     "height": 4.55,
+     "width": 12.17,
+     "tris": 7088,
+     "budget": 60000,
+     "parts": 386,
+     "file": "concrete__concrete_sushi_bar.glb",
+     "bytes": 175696,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Kitchen",
+       "storey": 0,
+       "y": 0.15,
+       "area": 9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Washroom",
+       "storey": 0,
+       "y": 0.15,
+       "area": 4.4,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Sushi Counter",
+       "storey": 0,
+       "y": 0.15,
+       "area": 35,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 1,
+     "colliders": 217
+    },
+    {
+     "name": "Concrete Izakaya",
+     "kind": "Restaurant",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style izakaya you can walk into, with 2 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Izakaya",
+     "style": "Concrete",
+     "floors": 2,
+     "size": [
+      12.67,
+      7.75,
+      9.5
+     ],
+     "height": 7.75,
+     "width": 12.67,
+     "tris": 16496,
+     "budget": 60000,
+     "parts": 806,
+     "file": "concrete__concrete_izakaya.glb",
+     "bytes": 396208,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 12.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 0,
+       "y": 0.15,
+       "area": 12,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bar Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 22.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.55,
+       "area": 13.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Tatami Room",
+       "storey": 1,
+       "y": 3.55,
+       "area": 23.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Party Room",
+       "storey": 1,
+       "y": 3.55,
+       "area": 13.8,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 2,
+     "colliders": 457
+    },
+    {
+     "name": "Concrete Cafe",
+     "kind": "Restaurant",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style cafe you can walk into, with 2 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Cafe",
+     "style": "Concrete",
+     "floors": 2,
+     "size": [
+      11.87,
+      7.75,
+      9
+     ],
+     "height": 7.75,
+     "width": 11.87,
+     "tris": 11612,
+     "budget": 60000,
+     "parts": 633,
+     "file": "concrete__concrete_cafe.glb",
+     "bytes": 287276,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 10.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Back Kitchen",
+       "storey": 0,
+       "y": 0.15,
+       "area": 11.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Cafe Floor",
+       "storey": 0,
+       "y": 0.15,
+       "area": 21.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.55,
+       "area": 11.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Upper Seating",
+       "storey": 1,
+       "y": 3.55,
+       "area": 40,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 2,
+     "colliders": 413
+    },
+    {
+     "name": "Concrete Drugstore",
+     "kind": "Shop",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style drugstore you can walk into, with one floor of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Drugstore",
+     "style": "Concrete",
+     "floors": 1,
+     "size": [
+      13.17,
+      4.55,
+      10.5
+     ],
+     "height": 4.55,
+     "width": 13.17,
+     "tris": 20336,
+     "budget": 60000,
+     "parts": 1650,
+     "file": "concrete__concrete_drugstore.glb",
+     "bytes": 521428,
+     "slots": [
+      "surface",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Pharmacy",
+       "storey": 0,
+       "y": 0.15,
+       "area": 10.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Stockroom",
+       "storey": 0,
+       "y": 0.15,
+       "area": 6.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Shop Floor",
+       "storey": 0,
+       "y": 0.15,
+       "area": 55.8,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 1,
+     "colliders": 512
+    },
+    {
+     "name": "Concrete Bookstore",
+     "kind": "Shop",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style bookstore you can walk into, with 2 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Bookstore",
+     "style": "Concrete",
+     "floors": 2,
+     "size": [
+      13.17,
+      8.15,
+      10
+     ],
+     "height": 8.15,
+     "width": 13.17,
+     "tris": 30264,
+     "budget": 60000,
+     "parts": 2464,
+     "file": "concrete__concrete_bookstore.glb",
+     "bytes": 840996,
+     "slots": [
+      "surface",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 13,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Stockroom",
+       "storey": 0,
+       "y": 0.15,
+       "area": 16.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Book Floor",
+       "storey": 0,
+       "y": 0.15,
+       "area": 33.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.75,
+       "area": 14.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manga Floor",
+       "storey": 1,
+       "y": 3.75,
+       "area": 57.3,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 2,
+     "colliders": 2399
+    },
+    {
+     "name": "Concrete Electronics Store",
+     "kind": "Shop",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style electronics store you can walk into, with 3 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Electronics Store",
+     "style": "Concrete",
+     "floors": 3,
+     "size": [
+      15.17,
+      14.95,
+      12.5
+     ],
+     "height": 14.95,
+     "width": 15.17,
+     "tris": 26564,
+     "budget": 120000,
+     "parts": 1917,
+     "file": "concrete__concrete_electronics_store.glb",
+     "bytes": 677100,
+     "slots": [
+      "surface",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 16,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Stockroom",
+       "storey": 0,
+       "y": 0.15,
+       "area": 22.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Phones and TVs",
+       "storey": 0,
+       "y": 0.15,
+       "area": 64.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.95,
+       "area": 11.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Computer Floor",
+       "storey": 1,
+       "y": 3.95,
+       "area": 99,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 7.75,
+       "area": 17.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Games and Toys",
+       "storey": 2,
+       "y": 7.75,
+       "area": 98.7,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 3,
+     "colliders": 948
+    },
+    {
+     "name": "Concrete Laundromat",
+     "kind": "Shop",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style laundromat you can walk into, with one floor of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Laundromat",
+     "style": "Concrete",
+     "floors": 1,
+     "size": [
+      11.17,
+      4.35,
+      8.5
+     ],
+     "height": 4.35,
+     "width": 11.17,
+     "tris": 4668,
+     "budget": 60000,
+     "parts": 327,
+     "file": "concrete__concrete_laundromat.glb",
+     "bytes": 124344,
+     "slots": [
+      "surface",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Back Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 14.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Laundry Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 29.9,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 1,
+     "colliders": 252
+    },
+    {
+     "name": "Concrete Police Box",
+     "kind": "Civic",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style police box you can walk into, with one floor of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Police Box",
+     "style": "Concrete",
+     "floors": 1,
+     "size": [
+      8.67,
+      4.35,
+      7
+     ],
+     "height": 4.35,
+     "width": 8.67,
+     "tris": 3348,
+     "budget": 60000,
+     "parts": 228,
+     "file": "concrete__concrete_police_box.glb",
+     "bytes": 89104,
+     "slots": [
+      "surface",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Rest Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 9.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Front Counter",
+       "storey": 0,
+       "y": 0.15,
+       "area": 15.5,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 1,
+     "colliders": 162
+    },
+    {
+     "name": "Concrete Post Office",
+     "kind": "Civic",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style post office you can walk into, with one floor of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Post Office",
+     "style": "Concrete",
+     "floors": 1,
+     "size": [
+      13.17,
+      4.55,
+      10.5
+     ],
+     "height": 4.55,
+     "width": 13.17,
+     "tris": 8392,
+     "budget": 60000,
+     "parts": 543,
+     "file": "concrete__concrete_post_office.glb",
+     "bytes": 218272,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Sorting Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 22.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Post Counter",
+       "storey": 0,
+       "y": 0.15,
+       "area": 45.8,
+       "reach": 0.99,
+       "ok": true
+      }
+     ],
+     "storeys": 1,
+     "colliders": 431
+    },
+    {
+     "name": "Concrete Bank Branch",
+     "kind": "Civic",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style bank branch you can walk into, with 2 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Bank Branch",
+     "style": "Concrete",
+     "floors": 2,
+     "size": [
+      15.17,
+      8.55,
+      11.5
+     ],
+     "height": 8.55,
+     "width": 15.17,
+     "tris": 22472,
+     "budget": 120000,
+     "parts": 1464,
+     "file": "concrete__concrete_bank_branch.glb",
+     "bytes": 578752,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 16,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Vault",
+       "storey": 0,
+       "y": 0.15,
+       "area": 25.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Banking Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 45.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.95,
+       "area": 17.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 1,
+       "y": 3.95,
+       "area": 37.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Loan Desks",
+       "storey": 1,
+       "y": 3.95,
+       "area": 33.4,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 2,
+     "colliders": 1128
+    },
+    {
+     "name": "Concrete Family Clinic",
+     "kind": "Civic",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style family clinic you can walk into, with 3 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Family Clinic",
+     "style": "Concrete",
+     "floors": 3,
+     "size": [
+      15.17,
+      14,
+      11.5
+     ],
+     "height": 14,
+     "width": 15.17,
+     "tris": 44552,
+     "budget": 120000,
+     "parts": 2975,
+     "file": "concrete__concrete_family_clinic.glb",
+     "bytes": 1114764,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 16.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Pharmacy",
+       "storey": 0,
+       "y": 0.15,
+       "area": 26.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Waiting Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 39.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.75,
+       "area": 12.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Exam Room One",
+       "storey": 1,
+       "y": 3.75,
+       "area": 22.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Exam Room Two",
+       "storey": 1,
+       "y": 3.75,
+       "area": 21.6,
+       "reach": 0.97,
+       "ok": true
+      },
+      {
+       "name": "Washroom",
+       "storey": 1,
+       "y": 3.75,
+       "area": 18.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 7.35,
+       "area": 17.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ward",
+       "storey": 2,
+       "y": 7.35,
+       "area": 28.3,
+       "reach": 0.94,
+       "ok": true
+      },
+      {
+       "name": "Doctors Office",
+       "storey": 2,
+       "y": 7.35,
+       "area": 38.3,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 3,
+     "colliders": 1398
+    },
+    {
+     "name": "Concrete Pencil Building",
+     "kind": "Mixed",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style pencil building you can walk into, with 6 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Pencil Building",
+     "style": "Concrete",
+     "floors": 6,
+     "size": [
+      15.17,
+      20.15,
+      7.3
+     ],
+     "height": 20.15,
+     "width": 15.17,
+     "tris": 35684,
+     "budget": 120000,
+     "parts": 2488,
+     "file": "concrete__concrete_pencil_building.glb",
+     "bytes": 933332,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 16.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Snack Bar",
+       "storey": 0,
+       "y": 0.15,
+       "area": 33.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.35,
+       "area": 13.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Hair Salon",
+       "storey": 1,
+       "y": 3.35,
+       "area": 34.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 6.55,
+       "area": 13.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Small Office",
+       "storey": 2,
+       "y": 6.55,
+       "area": 38.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 9.75,
+       "area": 13.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Studio Flat",
+       "storey": 3,
+       "y": 9.75,
+       "area": 33.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 12.95,
+       "area": 13.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Studio Flat",
+       "storey": 4,
+       "y": 12.95,
+       "area": 32.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 5",
+       "storey": 5,
+       "y": 16.15,
+       "area": 18.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Studio Flat",
+       "storey": 5,
+       "y": 16.15,
+       "area": 33.3,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 6,
+     "colliders": 1964
+    },
+    {
+     "name": "Concrete Karaoke Building",
+     "kind": "Entertainment",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style karaoke building you can walk into, with 5 floors joined by stairs and a lift of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Karaoke Building",
+     "style": "Concrete",
+     "floors": 5,
+     "size": [
+      16.17,
+      20.55,
+      12.5
+     ],
+     "height": 20.55,
+     "width": 16.17,
+     "tris": 29648,
+     "budget": 120000,
+     "parts": 2054,
+     "file": "concrete__concrete_karaoke_building.glb",
+     "bytes": 759944,
+     "slots": [
+      "surface",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 18.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 0,
+       "y": 0.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Front Desk",
+       "storey": 0,
+       "y": 0.15,
+       "area": 33.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Drink Bar",
+       "storey": 0,
+       "y": 0.15,
+       "area": 36.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.55,
+       "area": 14.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 1,
+       "y": 3.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room A",
+       "storey": 1,
+       "y": 3.55,
+       "area": 17.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room B",
+       "storey": 1,
+       "y": 3.55,
+       "area": 18,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room C",
+       "storey": 1,
+       "y": 3.55,
+       "area": 17,
+       "reach": 0.97,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 6.95,
+       "area": 14.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 2,
+       "y": 6.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room A",
+       "storey": 2,
+       "y": 6.95,
+       "area": 16.8,
+       "reach": 0.97,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room B",
+       "storey": 2,
+       "y": 6.95,
+       "area": 18.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room C",
+       "storey": 2,
+       "y": 6.95,
+       "area": 17.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 10.35,
+       "area": 14.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 3,
+       "y": 10.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room A",
+       "storey": 3,
+       "y": 10.35,
+       "area": 17.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room B",
+       "storey": 3,
+       "y": 10.35,
+       "area": 18.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room C",
+       "storey": 3,
+       "y": 10.35,
+       "area": 17.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 13.75,
+       "area": 19.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 4,
+       "y": 13.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room A",
+       "storey": 4,
+       "y": 13.75,
+       "area": 17.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room B",
+       "storey": 4,
+       "y": 13.75,
+       "area": 18,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Karaoke Room C",
+       "storey": 4,
+       "y": 13.75,
+       "area": 17.2,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 5,
+     "colliders": 1287
+    },
+    {
+     "name": "Concrete Game Center",
+     "kind": "Entertainment",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style game center you can walk into, with 3 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Game Center",
+     "style": "Concrete",
+     "floors": 3,
+     "size": [
+      16.17,
+      15.55,
+      12.5
+     ],
+     "height": 15.55,
+     "width": 16.17,
+     "tris": 24916,
+     "budget": 120000,
+     "parts": 1387,
+     "file": "concrete__concrete_game_center.glb",
+     "bytes": 610272,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 17.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Prize Counter",
+       "storey": 0,
+       "y": 0.15,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Claw Machines",
+       "storey": 0,
+       "y": 0.15,
+       "area": 67.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 4.15,
+       "area": 13.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Video Games",
+       "storey": 1,
+       "y": 4.15,
+       "area": 103.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 8.15,
+       "area": 19,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Rhythm and Racing",
+       "storey": 2,
+       "y": 8.15,
+       "area": 44.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Photo Booths",
+       "storey": 2,
+       "y": 8.15,
+       "area": 46.9,
+       "reach": 0.98,
+       "ok": true
+      }
+     ],
+     "storeys": 3,
+     "colliders": 822
+    },
+    {
+     "name": "Concrete Capsule Hotel",
+     "kind": "Hotel",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style capsule hotel you can walk into, with 5 floors joined by stairs and a lift of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Capsule Hotel",
+     "style": "Concrete",
+     "floors": 5,
+     "size": [
+      16.17,
+      19.7,
+      12.5
+     ],
+     "height": 19.7,
+     "width": 16.17,
+     "tris": 58436,
+     "budget": 120000,
+     "parts": 4395,
+     "file": "concrete__concrete_capsule_hotel.glb",
+     "bytes": 1518932,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 18.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 0,
+       "y": 0.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Front Desk",
+       "storey": 0,
+       "y": 0.15,
+       "area": 13.5,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Lounge",
+       "storey": 0,
+       "y": 0.15,
+       "area": 17.7,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Baths",
+       "storey": 0,
+       "y": 0.15,
+       "area": 26.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.55,
+       "area": 14.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 1,
+       "y": 3.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Capsule Room",
+       "storey": 1,
+       "y": 3.55,
+       "area": 19.5,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Locker Room",
+       "storey": 1,
+       "y": 3.55,
+       "area": 29,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 6.95,
+       "area": 14.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 2,
+       "y": 6.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Capsule Room",
+       "storey": 2,
+       "y": 6.95,
+       "area": 19,
+       "reach": 0.96,
+       "ok": true
+      },
+      {
+       "name": "Locker Room",
+       "storey": 2,
+       "y": 6.95,
+       "area": 28.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 10.35,
+       "area": 14.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 3,
+       "y": 10.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Capsule Room",
+       "storey": 3,
+       "y": 10.35,
+       "area": 20,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Locker Room",
+       "storey": 3,
+       "y": 10.35,
+       "area": 28.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 13.75,
+       "area": 19.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 4,
+       "y": 13.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Capsule Room",
+       "storey": 4,
+       "y": 13.75,
+       "area": 20.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Locker Room",
+       "storey": 4,
+       "y": 13.75,
+       "area": 30.2,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 5,
+     "colliders": 2686
+    },
+    {
+     "name": "Concrete Business Hotel",
+     "kind": "Hotel",
+     "sizeClass": "tokyoL",
+     "desc": "A Tokyo-style business hotel you can walk into, with 9 floors joined by stairs and a lift of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Business Hotel",
+     "style": "Concrete",
+     "floors": 9,
+     "size": [
+      18.17,
+      32.9,
+      14.5
+     ],
+     "height": 32.9,
+     "width": 18.17,
+     "tris": 70872,
+     "budget": 220000,
+     "parts": 4553,
+     "file": "concrete__concrete_business_hotel.glb",
+     "bytes": 1814280,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 0,
+       "y": 0.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Front Desk",
+       "storey": 0,
+       "y": 0.15,
+       "area": 18.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Breakfast Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 46.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lounge",
+       "storey": 0,
+       "y": 0.15,
+       "area": 23.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.45,
+       "area": 18.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 1,
+       "y": 3.45,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 01",
+       "storey": 1,
+       "y": 3.45,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 02",
+       "storey": 1,
+       "y": 3.45,
+       "area": 14.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 03",
+       "storey": 1,
+       "y": 3.45,
+       "area": 14.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 04",
+       "storey": 1,
+       "y": 3.45,
+       "area": 15.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 05",
+       "storey": 1,
+       "y": 3.45,
+       "area": 15.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 06",
+       "storey": 1,
+       "y": 3.45,
+       "area": 14.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 6.75,
+       "area": 18.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 2,
+       "y": 6.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 01",
+       "storey": 2,
+       "y": 6.75,
+       "area": 13.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 02",
+       "storey": 2,
+       "y": 6.75,
+       "area": 14.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 03",
+       "storey": 2,
+       "y": 6.75,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 04",
+       "storey": 2,
+       "y": 6.75,
+       "area": 13.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 05",
+       "storey": 2,
+       "y": 6.75,
+       "area": 15.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 06",
+       "storey": 2,
+       "y": 6.75,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 10.05,
+       "area": 18.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 3,
+       "y": 10.05,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 01",
+       "storey": 3,
+       "y": 10.05,
+       "area": 15.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 02",
+       "storey": 3,
+       "y": 10.05,
+       "area": 14.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 03",
+       "storey": 3,
+       "y": 10.05,
+       "area": 15.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 04",
+       "storey": 3,
+       "y": 10.05,
+       "area": 15.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 05",
+       "storey": 3,
+       "y": 10.05,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 06",
+       "storey": 3,
+       "y": 10.05,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 13.35,
+       "area": 18.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 4,
+       "y": 13.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 01",
+       "storey": 4,
+       "y": 13.35,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 02",
+       "storey": 4,
+       "y": 13.35,
+       "area": 14.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 03",
+       "storey": 4,
+       "y": 13.35,
+       "area": 15.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 04",
+       "storey": 4,
+       "y": 13.35,
+       "area": 13.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 05",
+       "storey": 4,
+       "y": 13.35,
+       "area": 14.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 06",
+       "storey": 4,
+       "y": 13.35,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 5",
+       "storey": 5,
+       "y": 16.65,
+       "area": 18.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 5,
+       "y": 16.65,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 01",
+       "storey": 5,
+       "y": 16.65,
+       "area": 15.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 02",
+       "storey": 5,
+       "y": 16.65,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 03",
+       "storey": 5,
+       "y": 16.65,
+       "area": 15.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 04",
+       "storey": 5,
+       "y": 16.65,
+       "area": 14.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 05",
+       "storey": 5,
+       "y": 16.65,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 06",
+       "storey": 5,
+       "y": 16.65,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 6",
+       "storey": 6,
+       "y": 19.95,
+       "area": 18.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 6,
+       "y": 19.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 01",
+       "storey": 6,
+       "y": 19.95,
+       "area": 15.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 02",
+       "storey": 6,
+       "y": 19.95,
+       "area": 15.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 03",
+       "storey": 6,
+       "y": 19.95,
+       "area": 13.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 04",
+       "storey": 6,
+       "y": 19.95,
+       "area": 13.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 05",
+       "storey": 6,
+       "y": 19.95,
+       "area": 15.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 06",
+       "storey": 6,
+       "y": 19.95,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 7",
+       "storey": 7,
+       "y": 23.25,
+       "area": 18.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 7,
+       "y": 23.25,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 01",
+       "storey": 7,
+       "y": 23.25,
+       "area": 15.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 02",
+       "storey": 7,
+       "y": 23.25,
+       "area": 14.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 03",
+       "storey": 7,
+       "y": 23.25,
+       "area": 14.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 04",
+       "storey": 7,
+       "y": 23.25,
+       "area": 15,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 05",
+       "storey": 7,
+       "y": 23.25,
+       "area": 14.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 06",
+       "storey": 7,
+       "y": 23.25,
+       "area": 14.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 8",
+       "storey": 8,
+       "y": 26.55,
+       "area": 23.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 8,
+       "y": 26.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 01",
+       "storey": 8,
+       "y": 26.55,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 02",
+       "storey": 8,
+       "y": 26.55,
+       "area": 14.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 03",
+       "storey": 8,
+       "y": 26.55,
+       "area": 15.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 04",
+       "storey": 8,
+       "y": 26.55,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 05",
+       "storey": 8,
+       "y": 26.55,
+       "area": 14.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Room 06",
+       "storey": 8,
+       "y": 26.55,
+       "area": 15.8,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 9,
+     "colliders": 3583
+    },
+    {
+     "name": "Concrete Mansion Apartments",
+     "kind": "Apartments",
+     "sizeClass": "tokyoL",
+     "desc": "A Tokyo-style mansion apartments you can walk into, with 6 floors joined by stairs and a lift of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Mansion Apartments",
+     "style": "Concrete",
+     "floors": 6,
+     "size": [
+      16.37,
+      21.2,
+      12.5
+     ],
+     "height": 21.2,
+     "width": 16.37,
+     "tris": 52524,
+     "budget": 220000,
+     "parts": 3552,
+     "file": "concrete__concrete_mansion_apartments.glb",
+     "bytes": 1361816,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 19,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 0,
+       "y": 0.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Entrance Lobby",
+       "storey": 0,
+       "y": 0.15,
+       "area": 40.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bike Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 34,
+       "reach": 0.95,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.15,
+       "area": 15.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 1,
+       "y": 3.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Living Room",
+       "storey": 1,
+       "y": 3.15,
+       "area": 10,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Bedroom",
+       "storey": 1,
+       "y": 3.15,
+       "area": 7.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Kitchen",
+       "storey": 1,
+       "y": 3.15,
+       "area": 11.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Bath",
+       "storey": 1,
+       "y": 3.15,
+       "area": 7.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat B Living Room",
+       "storey": 1,
+       "y": 3.15,
+       "area": 10.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat B Bedroom",
+       "storey": 1,
+       "y": 3.15,
+       "area": 9.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 6.15,
+       "area": 15.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 2,
+       "y": 6.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Living Room",
+       "storey": 2,
+       "y": 6.15,
+       "area": 10,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Bedroom",
+       "storey": 2,
+       "y": 6.15,
+       "area": 8,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Flat A Kitchen",
+       "storey": 2,
+       "y": 6.15,
+       "area": 10.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Bath",
+       "storey": 2,
+       "y": 6.15,
+       "area": 7.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat B Living Room",
+       "storey": 2,
+       "y": 6.15,
+       "area": 10.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat B Bedroom",
+       "storey": 2,
+       "y": 6.15,
+       "area": 7.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 9.15,
+       "area": 15.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 3,
+       "y": 9.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Living Room",
+       "storey": 3,
+       "y": 9.15,
+       "area": 10.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Bedroom",
+       "storey": 3,
+       "y": 9.15,
+       "area": 6.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Kitchen",
+       "storey": 3,
+       "y": 9.15,
+       "area": 11.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Bath",
+       "storey": 3,
+       "y": 9.15,
+       "area": 8.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat B Living Room",
+       "storey": 3,
+       "y": 9.15,
+       "area": 10.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat B Bedroom",
+       "storey": 3,
+       "y": 9.15,
+       "area": 6.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 12.15,
+       "area": 15.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 4,
+       "y": 12.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Living Room",
+       "storey": 4,
+       "y": 12.15,
+       "area": 9.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Bedroom",
+       "storey": 4,
+       "y": 12.15,
+       "area": 7.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Kitchen",
+       "storey": 4,
+       "y": 12.15,
+       "area": 10.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Bath",
+       "storey": 4,
+       "y": 12.15,
+       "area": 8.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat B Living Room",
+       "storey": 4,
+       "y": 12.15,
+       "area": 10.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat B Bedroom",
+       "storey": 4,
+       "y": 12.15,
+       "area": 7.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 5",
+       "storey": 5,
+       "y": 15.15,
+       "area": 20.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 5,
+       "y": 15.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Living Room",
+       "storey": 5,
+       "y": 15.15,
+       "area": 9.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Bedroom",
+       "storey": 5,
+       "y": 15.15,
+       "area": 8.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Kitchen",
+       "storey": 5,
+       "y": 15.15,
+       "area": 11.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat A Bath",
+       "storey": 5,
+       "y": 15.15,
+       "area": 7.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat B Living Room",
+       "storey": 5,
+       "y": 15.15,
+       "area": 10,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat B Bedroom",
+       "storey": 5,
+       "y": 15.15,
+       "area": 8,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 6,
+     "colliders": 2822
+    },
+    {
+     "name": "Concrete Tower Apartments",
+     "kind": "Apartments",
+     "sizeClass": "tokyoXL",
+     "desc": "A Tokyo-style tower apartments you can walk into, with 14 floors joined by stairs and a lift of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Tower Apartments",
+     "style": "Concrete",
+     "floors": 14,
+     "size": [
+      19.37,
+      46.28,
+      15.5
+     ],
+     "height": 46.28,
+     "width": 19.37,
+     "tris": 184352,
+     "budget": 420000,
+     "parts": 12205,
+     "file": "concrete__concrete_tower_apartments.glb",
+     "bytes": 5653484,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 24.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 0,
+       "y": 0.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Entrance Lobby",
+       "storey": 0,
+       "y": 0.15,
+       "area": 44.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bike Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 41.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Residents Lounge",
+       "storey": 0,
+       "y": 0.15,
+       "area": 38.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.15,
+       "area": 20.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 1,
+       "y": 3.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 1,
+       "y": 3.15,
+       "area": 14.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 1,
+       "y": 3.15,
+       "area": 12.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 1,
+       "y": 3.15,
+       "area": 19.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 1,
+       "y": 3.15,
+       "area": 10,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 1,
+       "y": 3.15,
+       "area": 13,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 1,
+       "y": 3.15,
+       "area": 12.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 1,
+       "y": 3.15,
+       "area": 25.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 6.15,
+       "area": 20.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 2,
+       "y": 6.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 2,
+       "y": 6.15,
+       "area": 12.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 2,
+       "y": 6.15,
+       "area": 12.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 2,
+       "y": 6.15,
+       "area": 19.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 2,
+       "y": 6.15,
+       "area": 10.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 2,
+       "y": 6.15,
+       "area": 14.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 2,
+       "y": 6.15,
+       "area": 12.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 2,
+       "y": 6.15,
+       "area": 24.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 9.15,
+       "area": 20.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 3,
+       "y": 9.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 3,
+       "y": 9.15,
+       "area": 12.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 3,
+       "y": 9.15,
+       "area": 11.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 3,
+       "y": 9.15,
+       "area": 18.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 3,
+       "y": 9.15,
+       "area": 10.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 3,
+       "y": 9.15,
+       "area": 12.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 3,
+       "y": 9.15,
+       "area": 12.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 3,
+       "y": 9.15,
+       "area": 24.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 12.15,
+       "area": 20.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 4,
+       "y": 12.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 4,
+       "y": 12.15,
+       "area": 14.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 4,
+       "y": 12.15,
+       "area": 12.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 4,
+       "y": 12.15,
+       "area": 18,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 4,
+       "y": 12.15,
+       "area": 10.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 4,
+       "y": 12.15,
+       "area": 14.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 4,
+       "y": 12.15,
+       "area": 12,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 4,
+       "y": 12.15,
+       "area": 24,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 5",
+       "storey": 5,
+       "y": 15.15,
+       "area": 20.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 5,
+       "y": 15.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 5,
+       "y": 15.15,
+       "area": 14,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 5,
+       "y": 15.15,
+       "area": 11.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 5,
+       "y": 15.15,
+       "area": 18,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 5,
+       "y": 15.15,
+       "area": 10.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 5,
+       "y": 15.15,
+       "area": 13.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 5,
+       "y": 15.15,
+       "area": 12.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 5,
+       "y": 15.15,
+       "area": 24.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 6",
+       "storey": 6,
+       "y": 18.15,
+       "area": 20.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 6,
+       "y": 18.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 6,
+       "y": 18.15,
+       "area": 14.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 6,
+       "y": 18.15,
+       "area": 12.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 6,
+       "y": 18.15,
+       "area": 19.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 6,
+       "y": 18.15,
+       "area": 10.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 6,
+       "y": 18.15,
+       "area": 14.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 6,
+       "y": 18.15,
+       "area": 11.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 6,
+       "y": 18.15,
+       "area": 24.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 7",
+       "storey": 7,
+       "y": 21.15,
+       "area": 20.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 7,
+       "y": 21.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 7,
+       "y": 21.15,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 7,
+       "y": 21.15,
+       "area": 12.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 7,
+       "y": 21.15,
+       "area": 18,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 7,
+       "y": 21.15,
+       "area": 10.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 7,
+       "y": 21.15,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 7,
+       "y": 21.15,
+       "area": 12.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 7,
+       "y": 21.15,
+       "area": 24.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 8",
+       "storey": 8,
+       "y": 24.15,
+       "area": 20.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 8,
+       "y": 24.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 8,
+       "y": 24.15,
+       "area": 14.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 8,
+       "y": 24.15,
+       "area": 12.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 8,
+       "y": 24.15,
+       "area": 17.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 8,
+       "y": 24.15,
+       "area": 10,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 8,
+       "y": 24.15,
+       "area": 14.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 8,
+       "y": 24.15,
+       "area": 11.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 8,
+       "y": 24.15,
+       "area": 24.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 9",
+       "storey": 9,
+       "y": 27.15,
+       "area": 20.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 9,
+       "y": 27.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 9,
+       "y": 27.15,
+       "area": 14.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 9,
+       "y": 27.15,
+       "area": 12,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 9,
+       "y": 27.15,
+       "area": 17.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 9,
+       "y": 27.15,
+       "area": 10.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 9,
+       "y": 27.15,
+       "area": 14.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 9,
+       "y": 27.15,
+       "area": 11.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 9,
+       "y": 27.15,
+       "area": 24.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 10",
+       "storey": 10,
+       "y": 30.15,
+       "area": 20.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 10,
+       "y": 30.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 10,
+       "y": 30.15,
+       "area": 14.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 10,
+       "y": 30.15,
+       "area": 13.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 10,
+       "y": 30.15,
+       "area": 17.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 10,
+       "y": 30.15,
+       "area": 10.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 10,
+       "y": 30.15,
+       "area": 14,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 10,
+       "y": 30.15,
+       "area": 11.8,
+       "reach": 0.98,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 10,
+       "y": 30.15,
+       "area": 24.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 11",
+       "storey": 11,
+       "y": 33.15,
+       "area": 20.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 11,
+       "y": 33.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 11,
+       "y": 33.15,
+       "area": 14.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 11,
+       "y": 33.15,
+       "area": 12.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 11,
+       "y": 33.15,
+       "area": 17.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 11,
+       "y": 33.15,
+       "area": 9.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 11,
+       "y": 33.15,
+       "area": 13.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 11,
+       "y": 33.15,
+       "area": 11.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 11,
+       "y": 33.15,
+       "area": 24.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 12",
+       "storey": 12,
+       "y": 36.15,
+       "area": 20.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 12,
+       "y": 36.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 12,
+       "y": 36.15,
+       "area": 15,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 12,
+       "y": 36.15,
+       "area": 11.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 12,
+       "y": 36.15,
+       "area": 17.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 12,
+       "y": 36.15,
+       "area": 10.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 12,
+       "y": 36.15,
+       "area": 14.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 12,
+       "y": 36.15,
+       "area": 13.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 12,
+       "y": 36.15,
+       "area": 24.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 13",
+       "storey": 13,
+       "y": 39.15,
+       "area": 25.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 13,
+       "y": 39.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Living Room",
+       "storey": 13,
+       "y": 39.15,
+       "area": 14.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bedroom",
+       "storey": 13,
+       "y": 39.15,
+       "area": 11.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 13,
+       "y": 39.15,
+       "area": 18.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bathroom",
+       "storey": 13,
+       "y": 39.15,
+       "area": 10.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Living Room",
+       "storey": 13,
+       "y": 39.15,
+       "area": 14.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Second Bedroom",
+       "storey": 13,
+       "y": 39.15,
+       "area": 11.7,
+       "reach": 0.97,
+       "ok": true
+      },
+      {
+       "name": "Study",
+       "storey": 13,
+       "y": 39.15,
+       "area": 24.8,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 14,
+     "colliders": 10028
+    },
+    {
+     "name": "Concrete Office Building",
+     "kind": "Office",
+     "sizeClass": "tokyoL",
+     "desc": "A Tokyo-style office building you can walk into, with 8 floors joined by stairs and a lift of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Office Building",
+     "style": "Concrete",
+     "floors": 8,
+     "size": [
+      17.17,
+      33.1,
+      13.5
+     ],
+     "height": 33.1,
+     "width": 17.17,
+     "tris": 140696,
+     "budget": 220000,
+     "parts": 7776,
+     "file": "concrete__concrete_office_building.glb",
+     "bytes": 4192576,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 19.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 0,
+       "y": 0.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Reception",
+       "storey": 0,
+       "y": 0.15,
+       "area": 33.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lobby Cafe",
+       "storey": 0,
+       "y": 0.15,
+       "area": 59.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.95,
+       "area": 15.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 1,
+       "y": 3.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 1,
+       "y": 3.95,
+       "area": 59.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 1,
+       "y": 3.95,
+       "area": 10.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 1,
+       "y": 3.95,
+       "area": 9.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 7.75,
+       "area": 15.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 2,
+       "y": 7.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 2,
+       "y": 7.75,
+       "area": 59.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 2,
+       "y": 7.75,
+       "area": 12.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 2,
+       "y": 7.75,
+       "area": 8.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 11.55,
+       "area": 15.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 3,
+       "y": 11.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 3,
+       "y": 11.55,
+       "area": 59.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 3,
+       "y": 11.55,
+       "area": 11.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 3,
+       "y": 11.55,
+       "area": 8.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 15.35,
+       "area": 15.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 4,
+       "y": 15.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 4,
+       "y": 15.35,
+       "area": 59.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 4,
+       "y": 15.35,
+       "area": 11.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 4,
+       "y": 15.35,
+       "area": 8.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 5",
+       "storey": 5,
+       "y": 19.15,
+       "area": 15.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 5,
+       "y": 19.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 5,
+       "y": 19.15,
+       "area": 59.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 5,
+       "y": 19.15,
+       "area": 20.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 5,
+       "y": 19.15,
+       "area": 8.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 6",
+       "storey": 6,
+       "y": 22.95,
+       "area": 15.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 6,
+       "y": 22.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 6,
+       "y": 22.95,
+       "area": 59.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 6,
+       "y": 22.95,
+       "area": 11.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 6,
+       "y": 22.95,
+       "area": 8.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 7",
+       "storey": 7,
+       "y": 26.75,
+       "area": 20.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 7,
+       "y": 26.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 7,
+       "y": 26.75,
+       "area": 59.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 7,
+       "y": 26.75,
+       "area": 12,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 7,
+       "y": 26.75,
+       "area": 7.7,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 8,
+     "colliders": 5518
+    },
+    {
+     "name": "Concrete Office High-Rise",
+     "kind": "Office",
+     "sizeClass": "tokyoXL",
+     "desc": "A Tokyo-style office high-rise you can walk into, with 16 floors joined by stairs and a lift of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Office High-Rise",
+     "style": "Concrete",
+     "floors": 16,
+     "size": [
+      21.17,
+      63.5,
+      16.5
+     ],
+     "height": 63.5,
+     "width": 21.17,
+     "tris": 280568,
+     "budget": 420000,
+     "parts": 17212,
+     "file": "concrete__concrete_office_high_rise.glb",
+     "bytes": 8470192,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 26.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 0,
+       "y": 0.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Reception",
+       "storey": 0,
+       "y": 0.15,
+       "area": 44.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lobby Cafe",
+       "storey": 0,
+       "y": 0.15,
+       "area": 64.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Convenience Corner",
+       "storey": 0,
+       "y": 0.15,
+       "area": 39.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.95,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 1,
+       "y": 3.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 1,
+       "y": 3.95,
+       "area": 118.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 1,
+       "y": 3.95,
+       "area": 21.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 1,
+       "y": 3.95,
+       "area": 18,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 1,
+       "y": 3.95,
+       "area": 8.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 7.75,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 2,
+       "y": 7.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 2,
+       "y": 7.75,
+       "area": 117.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 2,
+       "y": 7.75,
+       "area": 22.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 2,
+       "y": 7.75,
+       "area": 18.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 2,
+       "y": 7.75,
+       "area": 8.4,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 11.55,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 3,
+       "y": 11.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 3,
+       "y": 11.55,
+       "area": 117.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 3,
+       "y": 11.55,
+       "area": 22.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 3,
+       "y": 11.55,
+       "area": 18.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 3,
+       "y": 11.55,
+       "area": 8.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 15.35,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 4,
+       "y": 15.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 4,
+       "y": 15.35,
+       "area": 117.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 4,
+       "y": 15.35,
+       "area": 21.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 4,
+       "y": 15.35,
+       "area": 18,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 4,
+       "y": 15.35,
+       "area": 8.3,
+       "reach": 0.98,
+       "ok": true
+      },
+      {
+       "name": "Landing 5",
+       "storey": 5,
+       "y": 19.15,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 5,
+       "y": 19.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 5,
+       "y": 19.15,
+       "area": 117.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 5,
+       "y": 19.15,
+       "area": 21.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 5,
+       "y": 19.15,
+       "area": 18.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 5,
+       "y": 19.15,
+       "area": 8.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 6",
+       "storey": 6,
+       "y": 22.95,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 6,
+       "y": 22.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 6,
+       "y": 22.95,
+       "area": 117.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 6,
+       "y": 22.95,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 6,
+       "y": 22.95,
+       "area": 18,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 6,
+       "y": 22.95,
+       "area": 8.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 7",
+       "storey": 7,
+       "y": 26.75,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 7,
+       "y": 26.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 7,
+       "y": 26.75,
+       "area": 118.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 7,
+       "y": 26.75,
+       "area": 21.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 7,
+       "y": 26.75,
+       "area": 17.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 7,
+       "y": 26.75,
+       "area": 8.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 8",
+       "storey": 8,
+       "y": 30.55,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 8,
+       "y": 30.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 8,
+       "y": 30.55,
+       "area": 117.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 8,
+       "y": 30.55,
+       "area": 22.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 8,
+       "y": 30.55,
+       "area": 18.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 8,
+       "y": 30.55,
+       "area": 8.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 9",
+       "storey": 9,
+       "y": 34.35,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 9,
+       "y": 34.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 9,
+       "y": 34.35,
+       "area": 117.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 9,
+       "y": 34.35,
+       "area": 21.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 9,
+       "y": 34.35,
+       "area": 18.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 9,
+       "y": 34.35,
+       "area": 9.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 10",
+       "storey": 10,
+       "y": 38.15,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 10,
+       "y": 38.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 10,
+       "y": 38.15,
+       "area": 117.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 10,
+       "y": 38.15,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 10,
+       "y": 38.15,
+       "area": 18.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 10,
+       "y": 38.15,
+       "area": 8.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 11",
+       "storey": 11,
+       "y": 41.95,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 11,
+       "y": 41.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 11,
+       "y": 41.95,
+       "area": 117.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 11,
+       "y": 41.95,
+       "area": 22,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 11,
+       "y": 41.95,
+       "area": 18.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 11,
+       "y": 41.95,
+       "area": 8.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 12",
+       "storey": 12,
+       "y": 45.75,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 12,
+       "y": 45.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 12,
+       "y": 45.75,
+       "area": 117.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 12,
+       "y": 45.75,
+       "area": 22.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 12,
+       "y": 45.75,
+       "area": 18.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 12,
+       "y": 45.75,
+       "area": 9.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 13",
+       "storey": 13,
+       "y": 49.55,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 13,
+       "y": 49.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 13,
+       "y": 49.55,
+       "area": 117.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 13,
+       "y": 49.55,
+       "area": 21.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 13,
+       "y": 49.55,
+       "area": 18.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 13,
+       "y": 49.55,
+       "area": 9.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 14",
+       "storey": 14,
+       "y": 53.35,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 14,
+       "y": 53.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 14,
+       "y": 53.35,
+       "area": 116.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 14,
+       "y": 53.35,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 14,
+       "y": 53.35,
+       "area": 18.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 14,
+       "y": 53.35,
+       "area": 8.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 15",
+       "storey": 15,
+       "y": 57.15,
+       "area": 27.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 15,
+       "y": 57.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 15,
+       "y": 57.15,
+       "area": 117.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 15,
+       "y": 57.15,
+       "area": 22.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Manager Office",
+       "storey": 15,
+       "y": 57.15,
+       "area": 18.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 15,
+       "y": 57.15,
+       "area": 8.8,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 16,
+     "colliders": 12674
+    },
+    {
+     "name": "Concrete Skyscraper",
+     "kind": "Office",
+     "sizeClass": "tokyoXL",
+     "desc": "A Tokyo-style skyscraper you can walk into, with 22 floors joined by stairs and a lift of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Skyscraper",
+     "style": "Concrete",
+     "floors": 22,
+     "size": [
+      23.17,
+      87.88,
+      18.5
+     ],
+     "height": 87.88,
+     "width": 23.17,
+     "tris": 377860,
+     "budget": 420000,
+     "parts": 22896,
+     "file": "concrete__concrete_skyscraper.glb",
+     "bytes": 11287260,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 29.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 0,
+       "y": 0.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Grand Lobby",
+       "storey": 0,
+       "y": 0.15,
+       "area": 69.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lobby Cafe",
+       "storey": 0,
+       "y": 0.15,
+       "area": 74.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lobby Shop",
+       "storey": 0,
+       "y": 0.15,
+       "area": 64.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.95,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 1,
+       "y": 3.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 1,
+       "y": 3.95,
+       "area": 164.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 1,
+       "y": 3.95,
+       "area": 26.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 1,
+       "y": 3.95,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 1,
+       "y": 3.95,
+       "area": 11.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 7.75,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 2,
+       "y": 7.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 2,
+       "y": 7.75,
+       "area": 164.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 2,
+       "y": 7.75,
+       "area": 25.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 2,
+       "y": 7.75,
+       "area": 25.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 2,
+       "y": 7.75,
+       "area": 11.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 11.55,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 3,
+       "y": 11.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 3,
+       "y": 11.55,
+       "area": 165.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 3,
+       "y": 11.55,
+       "area": 25.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 3,
+       "y": 11.55,
+       "area": 25.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 3,
+       "y": 11.55,
+       "area": 11.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 15.35,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 4,
+       "y": 15.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 4,
+       "y": 15.35,
+       "area": 165.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 4,
+       "y": 15.35,
+       "area": 26.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 4,
+       "y": 15.35,
+       "area": 25.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 4,
+       "y": 15.35,
+       "area": 11.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 5",
+       "storey": 5,
+       "y": 19.15,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 5,
+       "y": 19.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 5,
+       "y": 19.15,
+       "area": 165.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 5,
+       "y": 19.15,
+       "area": 26.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 5,
+       "y": 19.15,
+       "area": 26.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 5,
+       "y": 19.15,
+       "area": 11.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 6",
+       "storey": 6,
+       "y": 22.95,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 6,
+       "y": 22.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 6,
+       "y": 22.95,
+       "area": 165.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 6,
+       "y": 22.95,
+       "area": 26,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 6,
+       "y": 22.95,
+       "area": 25.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 6,
+       "y": 22.95,
+       "area": 12,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 7",
+       "storey": 7,
+       "y": 26.75,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 7,
+       "y": 26.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 7,
+       "y": 26.75,
+       "area": 164.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 7,
+       "y": 26.75,
+       "area": 25.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 7,
+       "y": 26.75,
+       "area": 25.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 7,
+       "y": 26.75,
+       "area": 11.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 8",
+       "storey": 8,
+       "y": 30.55,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 8,
+       "y": 30.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 8,
+       "y": 30.55,
+       "area": 165.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 8,
+       "y": 30.55,
+       "area": 25.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 8,
+       "y": 30.55,
+       "area": 25.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 8,
+       "y": 30.55,
+       "area": 11,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Landing 9",
+       "storey": 9,
+       "y": 34.35,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 9,
+       "y": 34.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 9,
+       "y": 34.35,
+       "area": 165.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 9,
+       "y": 34.35,
+       "area": 26.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 9,
+       "y": 34.35,
+       "area": 25.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 9,
+       "y": 34.35,
+       "area": 11.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 10",
+       "storey": 10,
+       "y": 38.15,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 10,
+       "y": 38.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 10,
+       "y": 38.15,
+       "area": 165.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 10,
+       "y": 38.15,
+       "area": 25.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 10,
+       "y": 38.15,
+       "area": 26.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 10,
+       "y": 38.15,
+       "area": 11.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 11",
+       "storey": 11,
+       "y": 41.95,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 11,
+       "y": 41.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 11,
+       "y": 41.95,
+       "area": 165.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 11,
+       "y": 41.95,
+       "area": 26.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 11,
+       "y": 41.95,
+       "area": 26.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 11,
+       "y": 41.95,
+       "area": 11.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 12",
+       "storey": 12,
+       "y": 45.75,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 12,
+       "y": 45.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 12,
+       "y": 45.75,
+       "area": 165.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 12,
+       "y": 45.75,
+       "area": 26.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 12,
+       "y": 45.75,
+       "area": 26.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 12,
+       "y": 45.75,
+       "area": 11.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 13",
+       "storey": 13,
+       "y": 49.55,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 13,
+       "y": 49.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 13,
+       "y": 49.55,
+       "area": 164.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 13,
+       "y": 49.55,
+       "area": 25.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 13,
+       "y": 49.55,
+       "area": 26.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 13,
+       "y": 49.55,
+       "area": 11.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 14",
+       "storey": 14,
+       "y": 53.35,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 14,
+       "y": 53.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 14,
+       "y": 53.35,
+       "area": 165.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 14,
+       "y": 53.35,
+       "area": 25.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 14,
+       "y": 53.35,
+       "area": 25.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 14,
+       "y": 53.35,
+       "area": 11.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 15",
+       "storey": 15,
+       "y": 57.15,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 15,
+       "y": 57.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 15,
+       "y": 57.15,
+       "area": 165.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 15,
+       "y": 57.15,
+       "area": 25.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 15,
+       "y": 57.15,
+       "area": 25.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 15,
+       "y": 57.15,
+       "area": 11.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 16",
+       "storey": 16,
+       "y": 60.95,
+       "area": 25.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 16,
+       "y": 60.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 16,
+       "y": 60.95,
+       "area": 165.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 16,
+       "y": 60.95,
+       "area": 26.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 16,
+       "y": 60.95,
+       "area": 25.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 16,
+       "y": 60.95,
+       "area": 11.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 17",
+       "storey": 17,
+       "y": 64.75,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 17,
+       "y": 64.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 17,
+       "y": 64.75,
+       "area": 165.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 17,
+       "y": 64.75,
+       "area": 26.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 17,
+       "y": 64.75,
+       "area": 26.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 17,
+       "y": 64.75,
+       "area": 10.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 18",
+       "storey": 18,
+       "y": 68.55,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 18,
+       "y": 68.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 18,
+       "y": 68.55,
+       "area": 164.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 18,
+       "y": 68.55,
+       "area": 25.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 18,
+       "y": 68.55,
+       "area": 25.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 18,
+       "y": 68.55,
+       "area": 11.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 19",
+       "storey": 19,
+       "y": 72.35,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 19,
+       "y": 72.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 19,
+       "y": 72.35,
+       "area": 164.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 19,
+       "y": 72.35,
+       "area": 25.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 19,
+       "y": 72.35,
+       "area": 25.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 19,
+       "y": 72.35,
+       "area": 11,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 20",
+       "storey": 20,
+       "y": 76.15,
+       "area": 25.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 20,
+       "y": 76.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 20,
+       "y": 76.15,
+       "area": 165.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 20,
+       "y": 76.15,
+       "area": 26.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 20,
+       "y": 76.15,
+       "area": 26.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 20,
+       "y": 76.15,
+       "area": 11.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 21",
+       "storey": 21,
+       "y": 79.95,
+       "area": 30.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 21,
+       "y": 79.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Open Office",
+       "storey": 21,
+       "y": 79.95,
+       "area": 164.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Meeting Room",
+       "storey": 21,
+       "y": 79.95,
+       "area": 25.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Board Room",
+       "storey": 21,
+       "y": 79.95,
+       "area": 25.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Server Room",
+       "storey": 21,
+       "y": 79.95,
+       "area": 11.1,
+       "reach": 0.99,
+       "ok": true
+      }
+     ],
+     "storeys": 22,
+     "colliders": 16596
+    },
+    {
+     "name": "Concrete Department Store",
+     "kind": "Shop",
+     "sizeClass": "tokyoL",
+     "desc": "A Tokyo-style department store you can walk into, with 6 floors joined by stairs and a lift of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Department Store",
+     "style": "Concrete",
+     "floors": 6,
+     "size": [
+      21.17,
+      28.75,
+      16.5
+     ],
+     "height": 28.75,
+     "width": 21.17,
+     "tris": 69300,
+     "budget": 220000,
+     "parts": 4828,
+     "file": "concrete__concrete_department_store.glb",
+     "bytes": 1751708,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 25.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 0,
+       "y": 0.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Cosmetics",
+       "storey": 0,
+       "y": 0.15,
+       "area": 89.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Shoes and Bags",
+       "storey": 0,
+       "y": 0.15,
+       "area": 93.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 4.35,
+       "area": 21.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 1,
+       "y": 4.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ladies Fashion",
+       "storey": 1,
+       "y": 4.35,
+       "area": 93.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Mens Fashion",
+       "storey": 1,
+       "y": 4.35,
+       "area": 93.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 8.55,
+       "area": 21.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 2,
+       "y": 8.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kids Floor",
+       "storey": 2,
+       "y": 8.55,
+       "area": 89.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Sports Floor",
+       "storey": 2,
+       "y": 8.55,
+       "area": 93.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 12.75,
+       "area": 21.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 3,
+       "y": 12.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Homewares",
+       "storey": 3,
+       "y": 12.75,
+       "area": 80.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Electronics",
+       "storey": 3,
+       "y": 12.75,
+       "area": 88.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 16.95,
+       "area": 21.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 4,
+       "y": 16.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Food Hall",
+       "storey": 4,
+       "y": 16.95,
+       "area": 83.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bakery Corner",
+       "storey": 4,
+       "y": 16.95,
+       "area": 90.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 5",
+       "storey": 5,
+       "y": 21.15,
+       "area": 27.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 5,
+       "y": 21.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Restaurant Floor",
+       "storey": 5,
+       "y": 21.15,
+       "area": 91.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ramen Corner",
+       "storey": 5,
+       "y": 21.15,
+       "area": 87.8,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 6,
+     "colliders": 2421
+    },
+    {
+     "name": "Concrete Train Station",
+     "kind": "Transport",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style train station you can walk into, with 2 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Train Station",
+     "style": "Concrete",
+     "floors": 2,
+     "size": [
+      23.17,
+      12.35,
+      16.5
+     ],
+     "height": 12.35,
+     "width": 23.17,
+     "tris": 23076,
+     "budget": 120000,
+     "parts": 1625,
+     "file": "concrete__concrete_train_station.glb",
+     "bytes": 595100,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 27.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Station Office",
+       "storey": 0,
+       "y": 0.15,
+       "area": 31.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Washroom",
+       "storey": 0,
+       "y": 0.15,
+       "area": 20.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ticket Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 168.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 5.15,
+       "area": 29.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Platform One",
+       "storey": 1,
+       "y": 5.15,
+       "area": 119.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Platform Two",
+       "storey": 1,
+       "y": 5.15,
+       "area": 118.6,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 2,
+     "colliders": 1003
+    },
+    {
+     "name": "Concrete Parking Garage",
+     "kind": "Transport",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style parking garage you can walk into, with 4 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Parking Garage",
+     "style": "Concrete",
+     "floors": 4,
+     "size": [
+      20.17,
+      13.75,
+      15.5
+     ],
+     "height": 13.75,
+     "width": 20.17,
+     "tris": 39252,
+     "budget": 120000,
+     "parts": 2509,
+     "file": "concrete__concrete_parking_garage.glb",
+     "bytes": 990028,
+     "slots": [
+      "surface",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 25.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Pay Booth",
+       "storey": 0,
+       "y": 0.15,
+       "area": 18.2,
+       "reach": 0.86,
+       "ok": true
+      },
+      {
+       "name": "Parking Level",
+       "storey": 0,
+       "y": 0.15,
+       "area": 53.5,
+       "reach": 0.9,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.35,
+       "area": 21.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Parking Level",
+       "storey": 1,
+       "y": 3.35,
+       "area": 92.3,
+       "reach": 0.98,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 6.55,
+       "area": 21.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Parking Level",
+       "storey": 2,
+       "y": 6.55,
+       "area": 95.5,
+       "reach": 0.95,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 9.75,
+       "area": 26.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Parking Level",
+       "storey": 3,
+       "y": 9.75,
+       "area": 91.8,
+       "reach": 0.99,
+       "ok": true
+      }
+     ],
+     "storeys": 4,
+     "colliders": 1644
+    },
+    {
+     "name": "Concrete Shop Row",
+     "kind": "Shop",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style shop row you can walk into, with 2 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Shop Row",
+     "style": "Concrete",
+     "floors": 2,
+     "size": [
+      11.37,
+      7.75,
+      16.5
+     ],
+     "height": 7.75,
+     "width": 16.5,
+     "tris": 19708,
+     "budget": 60000,
+     "parts": 1504,
+     "file": "concrete__concrete_shop_row.glb",
+     "bytes": 512440,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 10,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Grocer",
+       "storey": 0,
+       "y": 0.15,
+       "area": 26.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Tea Shop",
+       "storey": 0,
+       "y": 0.15,
+       "area": 30,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bakery",
+       "storey": 0,
+       "y": 0.15,
+       "area": 27.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.55,
+       "area": 11.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat Living Room",
+       "storey": 1,
+       "y": 3.55,
+       "area": 44.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Flat Bedroom",
+       "storey": 1,
+       "y": 3.55,
+       "area": 40,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 2,
+     "colliders": 779
+    },
+    {
+     "name": "Concrete Public Bathhouse",
+     "kind": "Civic",
+     "sizeClass": "tokyoS",
+     "desc": "A Tokyo-style public bathhouse you can walk into, with one floor of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Public Bathhouse",
+     "style": "Concrete",
+     "floors": 1,
+     "size": [
+      15.17,
+      13.3,
+      11.5
+     ],
+     "height": 13.3,
+     "width": 15.17,
+     "tris": 8784,
+     "budget": 60000,
+     "parts": 602,
+     "file": "concrete__concrete_public_bathhouse.glb",
+     "bytes": 225404,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Mens Changing Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 18.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Womens Changing Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 17.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bath Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 65.9,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 1,
+     "colliders": 320
+    },
+    {
+     "name": "Concrete General Hospital",
+     "kind": "Civic",
+     "sizeClass": "tokyoL",
+     "desc": "A Tokyo-style general hospital you can walk into, with 6 floors joined by stairs and a lift of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "General Hospital",
+     "style": "Concrete",
+     "floors": 6,
+     "size": [
+      21.17,
+      24.3,
+      16.5
+     ],
+     "height": 24.3,
+     "width": 21.17,
+     "tris": 142196,
+     "budget": 220000,
+     "parts": 7808,
+     "file": "concrete__concrete_general_hospital.glb",
+     "bytes": 4267224,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 26.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 0,
+       "y": 0.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Reception",
+       "storey": 0,
+       "y": 0.15,
+       "area": 40.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Waiting Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 63,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Pharmacy",
+       "storey": 0,
+       "y": 0.15,
+       "area": 47.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.75,
+       "area": 22.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 1,
+       "y": 3.75,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ward A",
+       "storey": 1,
+       "y": 3.75,
+       "area": 44.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ward B",
+       "storey": 1,
+       "y": 3.75,
+       "area": 47.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Nurses Station",
+       "storey": 1,
+       "y": 3.75,
+       "area": 18.7,
+       "reach": 0.98,
+       "ok": true
+      },
+      {
+       "name": "Exam Room",
+       "storey": 1,
+       "y": 3.75,
+       "area": 22.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 7.35,
+       "area": 22.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 2,
+       "y": 7.35,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ward A",
+       "storey": 2,
+       "y": 7.35,
+       "area": 42.2,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Ward B",
+       "storey": 2,
+       "y": 7.35,
+       "area": 44.5,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Nurses Station",
+       "storey": 2,
+       "y": 7.35,
+       "area": 19.5,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Exam Room",
+       "storey": 2,
+       "y": 7.35,
+       "area": 22.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 3",
+       "storey": 3,
+       "y": 10.95,
+       "area": 22.8,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 3,
+       "y": 10.95,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ward A",
+       "storey": 3,
+       "y": 10.95,
+       "area": 45.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ward B",
+       "storey": 3,
+       "y": 10.95,
+       "area": 45.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Nurses Station",
+       "storey": 3,
+       "y": 10.95,
+       "area": 20.1,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Exam Room",
+       "storey": 3,
+       "y": 10.95,
+       "area": 21.6,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 4",
+       "storey": 4,
+       "y": 14.55,
+       "area": 22.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 4,
+       "y": 14.55,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ward A",
+       "storey": 4,
+       "y": 14.55,
+       "area": 43,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ward B",
+       "storey": 4,
+       "y": 14.55,
+       "area": 45.8,
+       "reach": 0.98,
+       "ok": true
+      },
+      {
+       "name": "Nurses Station",
+       "storey": 4,
+       "y": 14.55,
+       "area": 19.3,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Exam Room",
+       "storey": 4,
+       "y": 14.55,
+       "area": 21.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 5",
+       "storey": 5,
+       "y": 18.15,
+       "area": 28,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Lift",
+       "storey": 5,
+       "y": 18.15,
+       "area": 2.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Ward A",
+       "storey": 5,
+       "y": 18.15,
+       "area": 43.7,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Ward B",
+       "storey": 5,
+       "y": 18.15,
+       "area": 43.3,
+       "reach": 0.97,
+       "ok": true
+      },
+      {
+       "name": "Nurses Station",
+       "storey": 5,
+       "y": 18.15,
+       "area": 19.2,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Exam Room",
+       "storey": 5,
+       "y": 18.15,
+       "area": 22,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 6,
+     "colliders": 4423
+    },
+    {
+     "name": "Concrete School",
+     "kind": "Civic",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style school you can walk into, with 3 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "School",
+     "style": "Concrete",
+     "floors": 3,
+     "size": [
+      19.17,
+      14,
+      13.5
+     ],
+     "height": 14,
+     "width": 19.17,
+     "tris": 44224,
+     "budget": 120000,
+     "parts": 3488,
+     "file": "concrete__concrete_school.glb",
+     "bytes": 1204448,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 22.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Staff Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 63.4,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Classroom 1-A",
+       "storey": 0,
+       "y": 0.15,
+       "area": 61,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.75,
+       "area": 19,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Classroom 2-A",
+       "storey": 1,
+       "y": 3.75,
+       "area": 61.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Classroom 2-B",
+       "storey": 1,
+       "y": 3.75,
+       "area": 60.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 7.35,
+       "area": 23.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Music Room",
+       "storey": 2,
+       "y": 7.35,
+       "area": 65.9,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Library",
+       "storey": 2,
+       "y": 7.35,
+       "area": 67,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 3,
+     "colliders": 3122
+    },
+    {
+     "name": "Concrete Fire Station",
+     "kind": "Civic",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style fire station you can walk into, with 2 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Fire Station",
+     "style": "Concrete",
+     "floors": 2,
+     "size": [
+      17.17,
+      13.48,
+      13.5
+     ],
+     "height": 13.48,
+     "width": 17.17,
+     "tris": 21436,
+     "budget": 120000,
+     "parts": 1332,
+     "file": "concrete__concrete_fire_station.glb",
+     "bytes": 541116,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 18.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Gear Room",
+       "storey": 0,
+       "y": 0.15,
+       "area": 38.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Engine Bay",
+       "storey": 0,
+       "y": 0.15,
+       "area": 39.5,
+       "reach": 0.98,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 4.75,
+       "area": 20.1,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Bunk Room",
+       "storey": 1,
+       "y": 4.75,
+       "area": 29,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Kitchen",
+       "storey": 1,
+       "y": 4.75,
+       "area": 34.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Training Room",
+       "storey": 1,
+       "y": 4.75,
+       "area": 32,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 2,
+     "colliders": 903
+    },
+    {
+     "name": "Concrete Fitness Gym",
+     "kind": "Entertainment",
+     "sizeClass": "tokyoM",
+     "desc": "A Tokyo-style fitness gym you can walk into, with 3 floors joined by stairs of furnished rooms.",
+     "category": "building",
+     "set": "tokyo",
+     "building": "Fitness Gym",
+     "style": "Concrete",
+     "floors": 3,
+     "size": [
+      15.17,
+      12.35,
+      12.5
+     ],
+     "height": 12.35,
+     "width": 15.17,
+     "tris": 21440,
+     "budget": 120000,
+     "parts": 1542,
+     "file": "concrete__concrete_fitness_gym.glb",
+     "bytes": 555508,
+     "slots": [
+      "surface",
+      "foliage",
+      "emissive",
+      "water"
+     ],
+     "glow": true,
+     "water": true,
+     "wind": false,
+     "floating": 0,
+     "walkIn": true,
+     "rooms": [
+      {
+       "name": "Entrance Hall",
+       "storey": 0,
+       "y": 0.15,
+       "area": 16,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Front Desk",
+       "storey": 0,
+       "y": 0.15,
+       "area": 21,
+       "reach": 0.99,
+       "ok": true
+      },
+      {
+       "name": "Cardio Floor",
+       "storey": 0,
+       "y": 0.15,
+       "area": 51.3,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 1",
+       "storey": 1,
+       "y": 3.95,
+       "area": 11.7,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Weights Floor",
+       "storey": 1,
+       "y": 3.95,
+       "area": 98.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Landing 2",
+       "storey": 2,
+       "y": 7.75,
+       "area": 17.5,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Studio",
+       "storey": 2,
+       "y": 7.75,
+       "area": 50.2,
+       "reach": 1,
+       "ok": true
+      },
+      {
+       "name": "Locker Room",
+       "storey": 2,
+       "y": 7.75,
+       "area": 42.7,
+       "reach": 1,
+       "ok": true
+      }
+     ],
+     "storeys": 3,
+     "colliders": 972
+    }
+   ]
+  }
+ ]
+}
