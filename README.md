@@ -5,6 +5,6 @@ They are too big for the main site, so they live here and are listed in the main
 
 - Gallery and full model list: https://boo4blue.github.io/models/
 - Machine-readable index (every model, with direct download links): https://boo4blue.github.io/models/models.json
-- Direct file links use: https://raw.githubusercontent.com/boo4blue/models/main/<path>
+- Direct file links use: https://raw.githubusercontent.com/boo4blue/Models/main/<path>
 
 Files are being added.
